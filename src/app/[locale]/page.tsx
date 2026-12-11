@@ -52,8 +52,8 @@ export default async function Home(props: {
       />
       <main>
         <Hero lang={lang} showBanner={isBannerShown()} />
-        <About lang={lang} />
         <Services lang={lang} />
+        <About lang={lang} />
         <Testimonials lang={lang} />
         <Partners title={t("partners")} />
         <Faq lang={lang} />

@@ -26,7 +26,7 @@ export async function Services({ lang }: { lang: Locale }) {
   const more = moreIds.map((id) => allOffers.find((offer) => offer.id === id)!);
 
   return (
-    <section id="services" className="py-20 bg-background">
+    <section id="services" className="py-20 bg-background-secondary">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center space-y-4 mb-16">
           <h2 className="text-3xl md:text-4xl font-bold">
@@ -41,7 +41,7 @@ export async function Services({ lang }: { lang: Locale }) {
           {services.map((service) => (
             <Card
               key={service.id}
-              className="card-hover bg-card-dark border-border"
+              className="card-hover bg-card border-border"
             >
               <CardHeader className="text-center">
                 <div className="mb-4 mx-auto">

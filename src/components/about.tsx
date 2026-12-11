@@ -8,7 +8,7 @@ import { Locale } from "next-intl";
 export async function About({ lang }: { lang: Locale }) {
   const t = await getTranslations({ namespace: "Hero", locale: lang });
   return (
-    <section id="about" className="py-20 bg-background-secondary">
+    <section id="about" className="py-20 bg-background">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 mb-8">
         {/* Überschrift - nur auf mobilen Geräten */}
         <div className="text-center md:hidden mb-8">
