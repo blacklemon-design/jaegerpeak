@@ -33,11 +33,11 @@ export default function HeaderClient({ bannerTitleDe, bannerTitleEn, bannerDescr
             <IntlLink href="/" className={`text-foreground hover:text-primary transition-colors ${pathname === "/" || pathname == "/en" ? "text-primary font-bold": ""}`}>
               {labels.home}
             </IntlLink>
-            <IntlLink href="/about" className={`text-foreground hover:text-primary transition-colors ${pathname === "/about" || pathname === "/en/about" ? "text-primary font-bold": ""}`}>
-              {labels.about}
-            </IntlLink>
             <IntlLink href="/services" className={`text-foreground hover:text-primary transition-colors ${pathname === "/services" || pathname === "en/services" ? "text-primary font-bold": ""}`}>
               {labels.services}
+            </IntlLink>
+            <IntlLink href="/about" className={`text-foreground hover:text-primary transition-colors ${pathname === "/about" || pathname === "/en/about" ? "text-primary font-bold": ""}`}>
+              {labels.about}
             </IntlLink>
             {/** <IntlLink href="/#testimonials" className="text-foreground hover:text-primary transition-colors">
               Bewertungen
@@ -66,18 +66,18 @@ export default function HeaderClient({ bannerTitleDe, bannerTitleEn, bannerDescr
                 {labels.home}
               </IntlLink>
               <IntlLink
-                href="/about"
-                className="block px-3 py-2 text-foreground hover:text-primary transition-colors"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                {labels.about}
-              </IntlLink>
-              <IntlLink
                 href="/services"
                 className="block px-3 py-2 text-foreground hover:text-primary transition-colors"
                 onClick={() => setIsMenuOpen(false)}
               >
                 {labels.services}
+              </IntlLink>
+              <IntlLink
+                href="/about"
+                className="block px-3 py-2 text-foreground hover:text-primary transition-colors"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                {labels.about}
               </IntlLink>
               {/** <IntlLink
                 href="#testimonials"
