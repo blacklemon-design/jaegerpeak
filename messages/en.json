@@ -173,7 +173,7 @@
       },
       {
         "id": "performance-training",
-        "want": "prepare for a Hyrox or a competition",
+        "want": "prepare for a fitness competition or a race",
         "offer": "Performance Training",
         "price": "CHF 120.– per hour"
       },
@@ -386,7 +386,7 @@
         "id": "performance-training",
         "title": "Performance Training",
         "subtitle": "Ready for your competition day.",
-        "description": "You are preparing for a Hyrox, a race or a fitness competition, or you have a clear performance goal. I plan strength, endurance and technique so that you are ready on competition day. We train at Kraftwerk Fitness Heerbrugg, outdoors or at your home.",
+        "description": "You are preparing for a fitness competition or a race, or you have a clear performance goal. I plan strength, endurance and technique so that you are ready on competition day. We train at Kraftwerk Fitness Heerbrugg, outdoors or at your home.",
         "tables": [
           {
             "columns": [

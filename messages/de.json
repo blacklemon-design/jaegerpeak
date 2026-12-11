@@ -173,7 +173,7 @@
       },
       {
         "id": "performance-training",
-        "want": "dich auf einen Hyrox oder Wettkampf vorbereiten",
+        "want": "dich auf einen Fitness-Wettkampf oder Lauf vorbereiten",
         "offer": "Performance Training",
         "price": "CHF 120.– pro Stunde"
       },
@@ -386,7 +386,7 @@
         "id": "performance-training",
         "title": "Performance Training",
         "subtitle": "Bereit für deinen Wettkampftag.",
-        "description": "Du bereitest dich auf einen Hyrox, einen Lauf oder einen Fitness-Wettkampf vor, oder du hast ein klares Leistungsziel. Ich plane Kraft, Ausdauer und Technik so, dass du am Wettkampftag bereit bist. Wir trainieren im Kraftwerk Fitness Heerbrugg, draussen oder bei dir zu Hause.",
+        "description": "Du bereitest dich auf einen Fitness-Wettkampf oder einen Lauf vor, oder du hast ein klares Leistungsziel. Ich plane Kraft, Ausdauer und Technik so, dass du am Wettkampftag bereit bist. Wir trainieren im Kraftwerk Fitness Heerbrugg, draussen oder bei dir zu Hause.",
         "tables": [
           {
             "columns": [
