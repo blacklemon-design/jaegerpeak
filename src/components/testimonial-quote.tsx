@@ -8,6 +8,7 @@ export function TestimonialQuote({ quote, moreLabel, lessLabel }: { quote: strin
   const ref = useRef<HTMLParagraphElement>(null);
   const [open, setOpen] = useState(false);
   const [tooLong, setTooLong] = useState(false);
+  const wasOpen = useRef(false);
 
   useEffect(() => {
     const el = ref.current;
@@ -25,7 +26,10 @@ export function TestimonialQuote({ quote, moreLabel, lessLabel }: { quote: strin
     const el = ref.current;
     if (!el) return;
     // after closing a long review, bring the box back into view if its top is above the screen
-    if (!open) {
+    // (only right after closing, never on page load, otherwise #contact jumps end at the reviews)
+    const justClosed = wasOpen.current && !open;
+    wasOpen.current = open;
+    if (justClosed) {
       const card = el.closest("[data-slot='card']");
       const headerHeight = document.querySelector("header")?.getBoundingClientRect().height ?? 0;
       const top = card ? card.getBoundingClientRect().top : 0;
