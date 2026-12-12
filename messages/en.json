@@ -150,8 +150,8 @@
       {
         "id": "athletic-performance-training",
         "want": "get better in your sport as an athlete",
-        "offer": "Athletic Performance Training (specialty: tennis)",
-        "price": "from CHF 120.– per hour"
+        "offer": "Athletic Performance Coaching (specialty: tennis)",
+        "price": "Training from CHF 120.– per hour"
       },
       {
         "id": "personal-training",
@@ -201,9 +201,9 @@
     "items": [
       {
         "id": "athletic-performance-training",
-        "title": "Athletic Performance Training",
+        "title": "Athletic Performance Coaching",
         "subtitle": "Faster, stronger, more resilient in your sport.",
-        "description": "You want to take the next step in your sport. I train you 1:1, tailored to your sport, your club training and your competitions. That makes you faster, stronger and more resilient, with fewer injuries. We train at Kraftwerk Fitness Heerbrugg, outdoors or at your home.",
+        "description": "You want to take the next step in your sport. I train you 1:1, coach you with plans, season planning and testing, or both, tailored to your sport, your club training and your competitions.",
         "highlight": {
           "title": "Specialty: tennis",
           "text": "Tennis is my specialty. We train what counts on court: footwork, quick changes of direction, trunk rotation, a strong shoulder and the endurance for long matches. I plan around your tennis training and tournaments and coordinate with your tennis coach if needed."
@@ -216,36 +216,18 @@
             ],
             "rows": [
               [
-                "Athletic Performance Training",
-                "from CHF 120.– per hour, by arrangement"
-              ]
-            ]
-          },
-          {
-            "title": "Support (optional, cancellable monthly)",
-            "stack": true,
-            "columns": [
-              "Package",
-              "Price",
-              "Includes"
-            ],
-            "rows": [
-              [
-                "Basic",
-                "CHF 100.– / month",
-                "I am available for you, coordinate with your club coach and plan around training and competitions."
+                "Athletic Performance Training\n1:1 with me",
+                "from CHF 120.– per hour\nby arrangement"
               ],
               [
-                "Plus",
-                "CHF 200.– / month",
-                "Everything in Basic. On top, I plan your mobility and endurance and give you nutrition tips."
+                "Athletic Performance Coaching\nWeekly training plans, season planning, testing, nutrition tips",
+                "Individual price\nset in the initial consultation",
+                "Can be combined with Athletic Performance Training if needed"
               ]
             ]
           }
         ],
-        "notes": [
-          "You get a strength training plan with Training planning A."
-        ]
+        "pageLink": "More about JP Athletics"
       },
       {
         "id": "personal-training",
@@ -485,12 +467,12 @@
       "items": [
         {
           "id": "athletic-performance-training",
-          "title": "Athletic Performance Training",
+          "title": "Athletic Performance Coaching",
           "subtitle": "Any sport · Specialty: tennis",
           "points": [
-            "Faster, stronger, more resilient",
-            "Aligned with your club and competitions",
-            "Fewer injuries through the season"
+            "1:1 training, coaching or both",
+            "Training plans, season planning, testing",
+            "Aligned with your club and competitions"
           ],
           "price": "from CHF 120.– per hour"
         },
@@ -544,6 +526,7 @@
     "home": "Home",
     "about": "About",
     "services": "Services",
+    "jpAthletics": "JP Athletics",
     "contact": "Contact"
   },
   "Footer": {
@@ -556,7 +539,8 @@
     "datenschutzerklaerung": "Privacy Policy",
     "place": "Widnau – Switzerland",
     "developedby": "Developed with ",
-    "by": " by "
+    "by": " by ",
+    "jpAthletics": "JP Athletics"
   },
   "Banner": {
     "starts_in": "Starts in",
@@ -590,5 +574,54 @@
     "more": "Read more",
     "less": "Show less",
     "stars": "5 out of 5 stars"
+  },
+  "JPAthletics": {
+    "metaTitle": "JP Athletics – Athletic Performance Coaching in the Rhine Valley | Jäger Peak",
+    "metaDescription": "JP Athletics is the athletic performance coaching by Jäger Peak: 1:1 athletic training, training plans, season planning and testing for ambitious athletes. Specialty: tennis. Widnau, Rhine Valley.",
+    "brandName": "JP Athletics",
+    "eyebrow": "Athletic Performance Coaching by Jäger Peak",
+    "heroText": "For athletes who want more from their sport. I make you faster, stronger and more resilient, tailored to your sport, your club training and your competitions. My specialty is tennis.",
+    "button": "Book your free consultation",
+    "blocksTitle": "Two building blocks, freely combinable",
+    "blocksText": "Train with me, get coached by me, or combine both.",
+    "training": {
+      "title": "Athletic Performance Training",
+      "tag": "1:1 with me",
+      "text": "We train together so you become faster, stronger and more resilient, with fewer injuries. At Kraftwerk Fitness Heerbrugg, outdoors or at your home.",
+      "price": "from CHF 120.– per hour",
+      "priceNote": "by arrangement"
+    },
+    "coaching": {
+      "title": "Athletic Performance Coaching",
+      "tag": "Planning and guidance",
+      "points": [
+        "Weekly training plans",
+        "Season planning around training and competitions",
+        "Testing, so we measure your progress",
+        "Nutrition tips for training, competition and recovery"
+      ],
+      "price": "Individual price",
+      "priceNote": "depending on scope, we set it in the initial consultation",
+      "note": "Can be combined with Athletic Performance Training if needed"
+    },
+    "stepsTitle": "How we start",
+    "steps": [
+      {
+        "title": "Initial consultation",
+        "text": "We talk about your sport, your goals and your season. Free and without obligation."
+      },
+      {
+        "title": "Testing",
+        "text": "I test where you stand. Your plan is built on that."
+      },
+      {
+        "title": "Training and coaching",
+        "text": "You train with me, follow my plan, or both. Tests show you in black and white what changes."
+      }
+    ],
+    "ctaTitle": "Ready for the next step?",
+    "ctaText": "Send me a message and we will find out what you need.",
+    "allOffers": "See all services",
+    "more": "More about JP Athletics"
   }
 }

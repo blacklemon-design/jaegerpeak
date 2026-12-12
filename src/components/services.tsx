@@ -11,7 +11,7 @@ import { Link as IntlLink } from "../i18n/navigation";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { Locale } from "next-intl";
-import { offerIcons } from "./services-details";
+import { offerIcons, offerLogos } from "./services-details";
 
 // Texts: messages/de.json and messages/en.json, namespace "Offers" -> "home"
 type HomeOffer = { id: string; title: string; subtitle: string; points: string[]; price: string };
@@ -44,16 +44,21 @@ export async function Services({ lang }: { lang: Locale }) {
               className="card-hover bg-card border-border"
             >
               <CardHeader className="text-center">
-                <div className="mb-4 mx-auto">
-                  <Image
-                    height={48}
-                    width={48}
-                    src={offerIcons[service.id]}
-                    alt=""
-                    className="h-12 w-12 object-contain"
-                  />
+                <div className="mb-4 mx-auto h-12 flex items-center">
+                  {offerLogos[service.id] ? (
+                    // on the lighter home cards the green "JP" is hard to read, so the white one-colour logo is used here
+                    <img src="/images/jp-athletics/logo-weiss.svg" alt="JP Athletics" width={3495} height={860} className="h-11 w-auto" />
+                  ) : (
+                    <Image
+                      height={48}
+                      width={48}
+                      src={offerIcons[service.id]}
+                      alt=""
+                      className="h-12 w-12 object-contain"
+                    />
+                  )}
                 </div>
-                <CardTitle className="text-white hyphens-auto" lang={lang}>{service.title}</CardTitle>
+                <CardTitle className={`text-white ${offerLogos[service.id] ? "hyphens-manual" : "hyphens-auto"}`} lang={lang}>{service.title}</CardTitle>
                 <CardDescription className="text-foreground">
                   {service.subtitle}
                 </CardDescription>
@@ -75,7 +80,7 @@ export async function Services({ lang }: { lang: Locale }) {
                 </ul>
                 <div className="pt-4 border-t border-card space-y-4">
                   <p className="text-primary font-semibold text-center">{service.price}</p>
-                  <IntlLink href={{ pathname: '/services', hash: service.id }} passHref>
+                  <IntlLink href={offerLogos[service.id] ? "/jp-athletics" : { pathname: '/services', hash: service.id }} passHref>
                     <Button className="w-full bg-primary hover:bg-primary-hover text-white">
                       {t("sbutton")}
                     </Button>

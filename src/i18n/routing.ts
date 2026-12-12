@@ -11,6 +11,7 @@ export const routing = defineRouting({
     "/": "/",
     "/about": "/about",
     "/services": "/services",
+    "/jp-athletics": "/jp-athletics",
     "/impressum": "/impressum",
     "/datenschutzerklaerung": "/datenschutzerklaerung",
     "/#contact": "/#contact"

@@ -19,7 +19,7 @@ export function pageAlternates(locale: string, path: string): Metadata["alternat
   };
 }
 
-export const sitemapPaths = ["/", "/about", "/services", "/impressum", "/datenschutzerklaerung"];
+export const sitemapPaths = ["/", "/about", "/services", "/jp-athletics", "/impressum", "/datenschutzerklaerung"];
 
 export function sitemapUrl(locale: string, path: string) {
   return `${BASE_URL}${localizedPath(locale, path)}`;

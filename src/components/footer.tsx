@@ -83,6 +83,14 @@ export async function Footer({ lang }: { lang: Locale }) {
                   {t("services")}
                 </IntlLink>
               </li>
+              <li>
+                <IntlLink
+                  href="/jp-athletics"
+                  className="text-foreground hover:text-primary transition-colors"
+                >
+                  {t("jpAthletics")}
+                </IntlLink>
+              </li>
               {
                 /**}
               <li>

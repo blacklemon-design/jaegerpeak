@@ -150,8 +150,8 @@
       {
         "id": "athletic-performance-training",
         "want": "als Athlet in deiner Sportart besser werden",
-        "offer": "Athletic Performance Training (Spezialgebiet Tennis)",
-        "price": "ab CHF 120.– pro Stunde"
+        "offer": "Athletic Performance Coaching (Spezialgebiet Tennis)",
+        "price": "Training ab CHF 120.– pro Stunde"
       },
       {
         "id": "personal-training",
@@ -201,9 +201,9 @@
     "items": [
       {
         "id": "athletic-performance-training",
-        "title": "Athletic Performance Training",
+        "title": "Athletic Performance Coaching",
         "subtitle": "Schneller, stärker, belastbarer in deinem Sport.",
-        "description": "Du willst in deinem Sport den nächsten Schritt machen. Ich trainiere dich 1:1, abgestimmt auf deine Sportart, dein Vereinstraining und deine Wettkämpfe. So wirst du schneller, stärker und belastbarer und verletzt dich seltener. Wir trainieren im Kraftwerk Fitness Heerbrugg, draussen oder bei dir zu Hause.",
+        "description": "Du willst in deinem Sport den nächsten Schritt machen. Ich trainiere dich 1:1, coache dich mit Plänen, Saisonplanung und Testing oder beides, abgestimmt auf deine Sportart, dein Vereinstraining und deine Wettkämpfe.",
         "highlight": {
           "title": "Spezialgebiet Tennis",
           "text": "Tennis ist mein Spezialgebiet. Wir trainieren, was auf dem Platz zählt: Beinarbeit, schnelle Richtungswechsel, Rumpfrotation, eine starke Schulter und Ausdauer für lange Matches. Ich plane rund um dein Tennistraining und deine Turniere und spreche mich bei Bedarf mit deinem Tennistrainer ab."
@@ -216,36 +216,18 @@
             ],
             "rows": [
               [
-                "Athletic Performance Training",
-                "ab CHF 120.– pro Stunde, nach Absprache"
-              ]
-            ]
-          },
-          {
-            "title": "Betreuung (optional, monatlich kündbar)",
-            "stack": true,
-            "columns": [
-              "Paket",
-              "Preis",
-              "Inhalt"
-            ],
-            "rows": [
-              [
-                "Basis",
-                "CHF 100.– / Monat",
-                "Ich bin für dich erreichbar, spreche mich mit deinem Vereinstrainer ab und plane rund um Training und Wettkämpfe."
+                "Athletic Performance Training\n1:1 mit mir",
+                "ab CHF 120.– pro Stunde\nnach Absprache"
               ],
               [
-                "Plus",
-                "CHF 200.– / Monat",
-                "Alles aus Basis. Dazu plane ich deine Beweglichkeit und Ausdauer und gebe dir Ernährungstipps."
+                "Athletic Performance Coaching\nWöchentliche Trainingspläne, Saisonplanung, Testing, Ernährungstipps",
+                "Preis individuell\nim Erstgespräch",
+                "Bei Bedarf kombinierbar mit Athletic Performance Training"
               ]
             ]
           }
         ],
-        "notes": [
-          "Einen Krafttrainingsplan bekommst du mit der Trainingsplanung A."
-        ]
+        "pageLink": "Mehr zu JP Athletics"
       },
       {
         "id": "personal-training",
@@ -485,12 +467,12 @@
       "items": [
         {
           "id": "athletic-performance-training",
-          "title": "Athletic Performance Training",
+          "title": "Athletic Performance Coaching",
           "subtitle": "Jede Sportart · Spezialgebiet Tennis",
           "points": [
-            "Schneller, stärker, belastbarer",
-            "Abgestimmt auf Verein und Wettkämpfe",
-            "Weniger verletzt durch die Saison"
+            "Training 1:1, Coaching oder beides",
+            "Trainingspläne, Saisonplanung, Testing",
+            "Abgestimmt auf Verein und Wettkämpfe"
           ],
           "price": "ab CHF 120.– pro Stunde"
         },
@@ -544,6 +526,7 @@
     "home": "Home",
     "about": "Über mich",
     "services": "Angebote",
+    "jpAthletics": "JP Athletics",
     "contact": "Kontakt"
   },
   "Footer": {
@@ -556,7 +539,8 @@
     "datenschutzerklaerung": "Datenschutzerklärung",
     "place": "Widnau – Schweiz",
     "developedby": "Entwickelt mit ",
-    "by": " von "
+    "by": " von ",
+    "jpAthletics": "JP Athletics"
   },
   "Banner": {
     "starts_in": "Startet in",
@@ -590,5 +574,54 @@
     "more": "Mehr lesen",
     "less": "Weniger anzeigen",
     "stars": "5 von 5 Sternen"
+  },
+  "JPAthletics": {
+    "metaTitle": "JP Athletics – Athletic Performance Coaching im Rheintal | Jäger Peak",
+    "metaDescription": "JP Athletics ist das Athletic Performance Coaching von Jäger Peak: Athletiktraining 1:1, Trainingspläne, Saisonplanung und Testing für ambitionierte Athleten. Spezialgebiet Tennis. Widnau, Rheintal.",
+    "brandName": "JP Athletics",
+    "eyebrow": "Athletic Performance Coaching by Jäger Peak",
+    "heroText": "Für Athletinnen und Athleten, die in ihrem Sport mehr wollen. Ich mache dich schneller, stärker und belastbarer, abgestimmt auf deine Sportart, dein Vereinstraining und deine Wettkämpfe. Mein Spezialgebiet ist Tennis.",
+    "button": "Kostenloses Erstgespräch vereinbaren",
+    "blocksTitle": "Zwei Bausteine, frei kombinierbar",
+    "blocksText": "Du trainierst mit mir, lässt dich von mir coachen oder kombinierst beides.",
+    "training": {
+      "title": "Athletic Performance Training",
+      "tag": "1:1 mit mir",
+      "text": "Wir trainieren zusammen, damit du schneller, stärker und belastbarer wirst und dich seltener verletzt. Im Kraftwerk Fitness Heerbrugg, draussen oder bei dir zu Hause.",
+      "price": "ab CHF 120.– pro Stunde",
+      "priceNote": "nach Absprache"
+    },
+    "coaching": {
+      "title": "Athletic Performance Coaching",
+      "tag": "Planung und Begleitung",
+      "points": [
+        "Wöchentliche Trainingspläne",
+        "Saisonplanung rund um Training und Wettkämpfe",
+        "Testing, damit wir deinen Fortschritt messen",
+        "Ernährungstipps für Training, Wettkampf und Regeneration"
+      ],
+      "price": "Preis individuell",
+      "priceNote": "je nach Umfang, wir legen ihn im Erstgespräch fest",
+      "note": "Bei Bedarf kombinierbar mit Athletic Performance Training"
+    },
+    "stepsTitle": "So starten wir",
+    "steps": [
+      {
+        "title": "Erstgespräch",
+        "text": "Wir sprechen über deine Sportart, deine Ziele und deine Saison. Kostenlos und unverbindlich."
+      },
+      {
+        "title": "Testing",
+        "text": "Ich teste, wo du stehst. Daraus entsteht dein Plan."
+      },
+      {
+        "title": "Training und Coaching",
+        "text": "Du trainierst mit mir, nach meinem Plan oder beides. Tests zeigen dir schwarz auf weiss, was sich verändert."
+      }
+    ],
+    "ctaTitle": "Bereit für den nächsten Schritt?",
+    "ctaText": "Schreib mir, und wir finden heraus, was du brauchst.",
+    "allOffers": "Alle Angebote ansehen",
+    "more": "Mehr zu JP Athletics"
   }
 }

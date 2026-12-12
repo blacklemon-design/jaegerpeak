@@ -8,6 +8,7 @@ export default async function Header({ bannerTitleDe, bannerTitleEn, bannerDescr
     home: t("Header.home"),
     about: t("Header.about"),
     services: t("Header.services"),
+    jpAthletics: t("Header.jpAthletics"),
     contact: t("Header.contact"),
     starts_in: t("Banner.starts_in"),
     ends_in: t("Banner.ends_in")

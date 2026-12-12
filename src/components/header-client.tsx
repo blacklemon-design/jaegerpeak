@@ -13,6 +13,7 @@ type Labels = {
   home: string;
   about: string;
   services: string;
+  jpAthletics: string;
   contact: string;
   starts_in: string;
   ends_in: string;
@@ -35,6 +36,9 @@ export default function HeaderClient({ bannerTitleDe, bannerTitleEn, bannerDescr
             </IntlLink>
             <IntlLink href="/services" className={`text-foreground hover:text-primary transition-colors ${pathname === "/services" || pathname === "en/services" ? "text-primary font-bold": ""}`}>
               {labels.services}
+            </IntlLink>
+            <IntlLink href="/jp-athletics" className={`text-foreground hover:text-primary transition-colors ${pathname === "/jp-athletics" || pathname === "/en/jp-athletics" ? "text-primary font-bold": ""}`}>
+              {labels.jpAthletics}
             </IntlLink>
             <IntlLink href="/about" className={`text-foreground hover:text-primary transition-colors ${pathname === "/about" || pathname === "/en/about" ? "text-primary font-bold": ""}`}>
               {labels.about}
@@ -71,6 +75,13 @@ export default function HeaderClient({ bannerTitleDe, bannerTitleEn, bannerDescr
                 onClick={() => setIsMenuOpen(false)}
               >
                 {labels.services}
+              </IntlLink>
+              <IntlLink
+                href="/jp-athletics"
+                className="block px-3 py-2 text-foreground hover:text-primary transition-colors"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                {labels.jpAthletics}
               </IntlLink>
               <IntlLink
                 href="/about"

@@ -7,7 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: sitemapUrl(locale, path),
       lastModified: new Date(),
       changeFrequency: "monthly" as const,
-      priority: path === "/" ? 1 : path === "/about" || path === "/services" ? 0.8 : 0.3,
+      priority: path === "/" ? 1 : path === "/about" || path === "/services" || path === "/jp-athletics" ? 0.8 : 0.3,
     }))
   );
 }
