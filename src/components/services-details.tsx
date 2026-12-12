@@ -285,7 +285,7 @@ export async function ServiceDetails({ lang, showBanner }: { lang: Locale; showB
                     <div className="flex flex-col sm:flex-row gap-4 pt-6 border-t border-card">
                       {offer.pageLink && (
                         <IntlLink href="/jp-athletics" className="w-full">
-                          <Button variant="outline" className="w-full border-primary bg-transparent text-white hover:bg-primary hover:text-white">
+                          <Button variant="outline" className="w-full border-primary bg-transparent text-white hover:bg-primary hover:text-white dark:border-primary dark:bg-transparent dark:hover:bg-primary">
                             {offer.pageLink}
                           </Button>
                         </IntlLink>
