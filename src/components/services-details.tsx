@@ -174,7 +174,7 @@ export async function ServiceDetails({ lang, showBanner }: { lang: Locale; showB
                 <li key={row.id} className={i === 0 ? "md:col-span-2" : ""}>
                   <a
                     href={`#${row.id}`}
-                    className="card-hover group flex md:flex-col gap-4 md:gap-3 h-full rounded-xl border border-card bg-card-dark p-4 md:p-5"
+                    className={`card-hover group flex ${offerLogos[row.id] ? "flex-col gap-3" : "gap-4 md:gap-3"} md:flex-col h-full rounded-xl border border-card bg-card-dark p-4 md:p-5`}
                   >
                     {offerLogos[row.id] ? (
                       <img src={offerLogos[row.id]} alt="JP Athletics" width={3495} height={860} className="h-10 w-auto self-start flex-none" />
@@ -182,7 +182,7 @@ export async function ServiceDetails({ lang, showBanner }: { lang: Locale; showB
                       <Image height={40} width={40} src={offerIcons[row.id]} alt="" className="h-10 w-10 object-contain flex-none" />
                     )}
                     <span className="flex flex-col gap-1 min-w-0 md:flex-1">
-                      <span className={`text-white font-semibold group-hover:text-primary transition-colors ${offerLogos[row.id] ? "hyphens-manual" : "hyphens-auto"}`} lang={lang}>
+                      <span className={`text-white font-semibold group-hover:text-primary transition-colors ${offerLogos[row.id] ? "hyphens-manual mb-6" : "hyphens-auto"}`} lang={lang}>
                         {row.offer}
                       </span>
                       <span className="text-gray-300 text-sm md:flex-1">{row.want}</span>
