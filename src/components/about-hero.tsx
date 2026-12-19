@@ -4,11 +4,20 @@ import { Link as IntlLink } from "../i18n/navigation";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { Locale } from "next-intl";
+import { PhotoSlider } from "./photo-slider";
 
 export async function AboutHero(
   { lang, showBanner }: { lang: Locale, showBanner: boolean },
 ) {
   const t = await getTranslations({ namespace: "About", locale: lang });
+  const slider = (
+    <PhotoSlider
+      photos={t.raw("photos") as { src: string; alt: string }[]}
+      prevLabel={t("photosPrev")}
+      nextLabel={t("photosNext")}
+      dotLabel={t("photosDot")}
+    />
+  );
 
   return (
     <section
@@ -33,11 +42,7 @@ export async function AboutHero(
 
           {/* Bild - nur auf mobilen Geräten */}
           <div className="relative w-full max-w-md mx-auto">
-            <img
-              src="/images/über_mich_2.jpeg"
-              alt="Ramon Jäger - Personal Trainer"
-              className="object-contain rounded-2xl"
-            />
+            {slider}
           </div>
 
           {/* Text-Inhalt */}
@@ -91,12 +96,8 @@ export async function AboutHero(
               </IntlLink>
             </div>
           </div>
-          <div className="relative w-full">
-            <img
-              src="/images/über_mich_2.jpeg"
-              alt="Ramon Jäger - Personal Trainer"
-              className="object-contain rounded-2xl"
-            />
+          <div className="relative w-full max-w-md mx-auto">
+            {slider}
           </div>
         </div>
       </div>

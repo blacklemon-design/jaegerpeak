@@ -138,7 +138,24 @@
           "text": "Mit Spezialgebiet Tennis und laufenden Ausbildungen in Performance und Athletik."
         }
       ]
-    }
+    },
+    "photos": [
+      {
+        "src": "/images/ramon/see.jpg",
+        "alt": "Ramon Jäger am See"
+      },
+      {
+        "src": "/images/ramon/home-gym.jpg",
+        "alt": "Ramon Jäger im Gym"
+      },
+      {
+        "src": "/images/ramon/tennis-silhouette.jpg",
+        "alt": "Silhouette von Ramon Jäger mit Tennisschläger"
+      }
+    ],
+    "photosPrev": "Vorheriges Bild",
+    "photosNext": "Nächstes Bild",
+    "photosDot": "Bild"
   },
   "Services": {
     "htitle1": "Meine ",

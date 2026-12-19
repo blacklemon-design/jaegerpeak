@@ -36,7 +36,9 @@ export async function About({ lang }: { lang: Locale }) {
             </div>
             <div className="relative max-w-md mx-auto md:hidden mb-8">
               <img
-                src="/images/über_mich.jpeg"
+                src="/images/ramon/hoodie-gym.jpg"
+                width={1200}
+                height={1600}
                 alt="Ramon Jäger - Personal Trainer und Athletiktrainer"
                 className="rounded-2xl w-full h-auto object-cover mx-auto max-h-160"
               />
@@ -80,7 +82,9 @@ export async function About({ lang }: { lang: Locale }) {
           {/* Desktop Bild */}
           <div className="relative hidden md:block">
             <img
-              src="/images/über_mich.jpeg"
+              src="/images/ramon/hoodie-gym.jpg"
+                width={1200}
+                height={1600}
               alt="Ramon Jäger - Personal Trainer und Athletiktrainer"
               className="rounded-2xl w-full h-auto object-cover mx-auto max-h-160"
             />

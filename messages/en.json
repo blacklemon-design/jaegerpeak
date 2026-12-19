@@ -138,7 +138,24 @@
           "text": "Specialising in tennis, with ongoing training in performance and athletics."
         }
       ]
-    }
+    },
+    "photos": [
+      {
+        "src": "/images/ramon/see.jpg",
+        "alt": "Ramon Jäger by the lake"
+      },
+      {
+        "src": "/images/ramon/home-gym.jpg",
+        "alt": "Ramon Jäger in the gym"
+      },
+      {
+        "src": "/images/ramon/tennis-silhouette.jpg",
+        "alt": "Silhouette of Ramon Jäger with a tennis racket"
+      }
+    ],
+    "photosPrev": "Previous photo",
+    "photosNext": "Next photo",
+    "photosDot": "Photo"
   },
   "Services": {
     "htitle1": "My ",
